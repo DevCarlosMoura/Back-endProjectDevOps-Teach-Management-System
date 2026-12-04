@@ -1,8 +1,12 @@
 # Sistema de Gerenciamento de Professores
 
+## Estado do projeto
+
+**Em andamento.** O fluxo atual inclui autenticação e operações de cadastro e gerenciamento de professores. A próxima entrega é validar o fluxo completo com dados de exemplo e atualizar a apresentação do sistema a partir de uma execução local.
+
 ## Descrição do Projeto
 
-Este é um sistema completo para cadastro e gerenciamento de professores, permitindo a vinculação de docentes a disciplinas e horários. O projeto foi desenvolvido como uma aplicação full-stack, com um backend robusto e um frontend reativo para uma experiência de usuário fluida.
+Aplicação acadêmica com frontend em React e API em TypeScript para cadastro e gerenciamento de professores.
 
 ### Proposta do Sistema
 
